@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: e6d320409243fda43b3e552bee9ad77a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4237340035505529093
+    second: LogoVTV_RGB_0
+  - first:
+      213: -1168374392994354240
+    second: LogoVTV_RGB_1
+  - first:
+      213: 7607280343756423816
+    second: LogoVTV_RGB_2
+  - first:
+      213: 1120607481044721331
+    second: LogoVTV_RGB_3
+  - first:
+      213: 2329889553292418725
+    second: LogoVTV_RGB_4
+  - first:
+      213: 330650160655928610
+    second: LogoVTV_RGB_5
+  - first:
+      213: -8067262630232989743
+    second: LogoVTV_RGB_6
+  - first:
+      213: 7728675642840614896
+    second: LogoVTV_RGB_7
+  - first:
+      213: -703211292554032623
+    second: LogoVTV_RGB_8
+  - first:
+      213: 1623545069414017715
+    second: LogoVTV_RGB_9
+  - first:
+      213: 5276116784284740966
+    second: LogoVTV_RGB_10
+  - first:
+      213: -176535486702120960
+    second: LogoVTV_RGB_11
+  - first:
+      213: 349312592761340863
+    second: LogoVTV_RGB_12
+  - first:
+      213: -5929298592989906524
+    second: LogoVTV_RGB_13
+  - first:
+      213: -6240669252475365776
+    second: LogoVTV_RGB_14
+  - first:
+      213: -42749112072247496
+    second: LogoVTV_RGB_15
+  - first:
+      213: -99036957819527590
+    second: LogoVTV_RGB_16
+  - first:
+      213: -4447128339848089048
+    second: LogoVTV_RGB_17
+  - first:
+      213: 3286012928999801547
+    second: LogoVTV_RGB_18
+  - first:
+      213: 1177250677859508358
+    second: LogoVTV_RGB_19
+  - first:
+      213: 4716687344072881311
+    second: LogoVTV_RGB_20
+  - first:
+      213: 7197310530875674218
+    second: LogoVTV_RGB_21
+  - first:
+      213: 6129359704233428525
+    second: LogoVTV_RGB_22
+  - first:
+      213: -4896431267570948668
+    second: LogoVTV_RGB_23
+  - first:
+      213: 2945361550788386043
+    second: LogoVTV_RGB_24
+  - first:
+      213: -8411559634571562808
+    second: LogoVTV_RGB_25
+  - first:
+      213: 7875133113713694719
+    second: LogoVTV_RGB_26
+  - first:
+      213: 4210820778474511084
+    second: LogoVTV_RGB_27
+  - first:
+      213: 5811556114501779490
+    second: LogoVTV_RGB_28
+  - first:
+      213: 619976834495402721
+    second: LogoVTV_RGB_29
+  - first:
+      213: -6565804640287441145
+    second: LogoVTV_RGB_30
+  - first:
+      213: -9158509250882843111
+    second: LogoVTV_RGB_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LogoVTV_RGB_0
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 388
+        width: 685
+        height: 657
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50129d8df4e0eca30800000000000000
+      internalID: 4237340035505529093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_1
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 934
+        width: 257
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cba8ec0ea919cfe0800000000000000
+      internalID: -1168374392994354240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_2
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 390
+        width: 361
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882c964ea2d729960800000000000000
+      internalID: 7607280343756423816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_3
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 390
+        width: 126
+        height: 658
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bed05811923d8f00800000000000000
+      internalID: 1120607481044721331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_4
+      rect:
+        serializedVersion: 2
+        x: 3798
+        y: 930
+        width: 121
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae53e5543e655020800000000000000
+      internalID: 2329889553292418725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_5
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 390
+        width: 126
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d82dab194b69400800000000000000
+      internalID: 330650160655928610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_6
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 390
+        width: 457
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfdd2741635b0090800000000000000
+      internalID: -8067262630232989743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_7
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 390
+        width: 351
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f78ab38c85c14b60800000000000000
+      internalID: 7728675642840614896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_8
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 390
+        width: 452
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a06412e01bd36f0800000000000000
+      internalID: -703211292554032623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_9
+      rect:
+        serializedVersion: 2
+        x: 2675
+        y: 390
+        width: 431
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba624383adf78610800000000000000
+      internalID: 1623545069414017715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_10
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 390
+        width: 458
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66da4c0e248883940800000000000000
+      internalID: 5276116784284740966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_11
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 150
+        width: 120
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0009ed009e1dc8df0800000000000000
+      internalID: -176535486702120960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_12
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 148
+        width: 135
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb34c1fc3f109d400800000000000000
+      internalID: 349312592761340863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_13
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 148
+        width: 114
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9fc9d2856e6bda0800000000000000
+      internalID: -5929298592989906524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_14
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 150
+        width: 110
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076d08d1160b469a0800000000000000
+      internalID: -6240669252475365776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_15
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 148
+        width: 84
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8376878b8ef186ff0800000000000000
+      internalID: -42749112072247496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_16
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 148
+        width: 134
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e188d596620aef0800000000000000
+      internalID: -99036957819527590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_17
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 148
+        width: 114
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82238c83650a842c0800000000000000
+      internalID: -4447128339848089048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_18
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 150
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2cf5059534a9d20800000000000000
+      internalID: 3286012928999801547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_19
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 150
+        width: 114
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6806761114f665010800000000000000
+      internalID: 1177250677859508358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_20
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 150
+        width: 98
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f947b0c362a057140800000000000000
+      internalID: 4716687344072881311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_21
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 150
+        width: 121
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ec50b7bcbf1e360800000000000000
+      internalID: 7197310530875674218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_22
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 188
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d264d6f1d2cdf0550800000000000000
+      internalID: 6129359704233428525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_23
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 150
+        width: 120
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5615d54b16c0cb0800000000000000
+      internalID: -4896431267570948668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_24
+      rect:
+        serializedVersion: 2
+        x: 2533
+        y: 148
+        width: 135
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcd5d9a9b600e820800000000000000
+      internalID: 2945361550788386043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_25
+      rect:
+        serializedVersion: 2
+        x: 2704
+        y: 148
+        width: 114
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0f8562413244b80800000000000000
+      internalID: -8411559634571562808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_26
+      rect:
+        serializedVersion: 2
+        x: 2863
+        y: 150
+        width: 110
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff712d9b7d71a4d60800000000000000
+      internalID: 7875133113713694719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_27
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 150
+        width: 128
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea9ec92037df6a30800000000000000
+      internalID: 4210820778474511084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_28
+      rect:
+        serializedVersion: 2
+        x: 3205
+        y: 150
+        width: 137
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220c025ce7bc6a050800000000000000
+      internalID: 5811556114501779490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_29
+      rect:
+        serializedVersion: 2
+        x: 3375
+        y: 150
+        width: 84
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2d11d65a99a9800800000000000000
+      internalID: 619976834495402721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_30
+      rect:
+        serializedVersion: 2
+        x: 3493
+        y: 148
+        width: 114
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f3e0f777391e4a0800000000000000
+      internalID: -6565804640287441145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoVTV_RGB_31
+      rect:
+        serializedVersion: 2
+        x: 3652
+        y: 150
+        width: 98
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ecff43c5076e080800000000000000
+      internalID: -9158509250882843111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LogoVTV_RGB_0: 4237340035505529093
+      LogoVTV_RGB_1: -1168374392994354240
+      LogoVTV_RGB_10: 5276116784284740966
+      LogoVTV_RGB_11: -176535486702120960
+      LogoVTV_RGB_12: 349312592761340863
+      LogoVTV_RGB_13: -5929298592989906524
+      LogoVTV_RGB_14: -6240669252475365776
+      LogoVTV_RGB_15: -42749112072247496
+      LogoVTV_RGB_16: -99036957819527590
+      LogoVTV_RGB_17: -4447128339848089048
+      LogoVTV_RGB_18: 3286012928999801547
+      LogoVTV_RGB_19: 1177250677859508358
+      LogoVTV_RGB_2: 7607280343756423816
+      LogoVTV_RGB_20: 4716687344072881311
+      LogoVTV_RGB_21: 7197310530875674218
+      LogoVTV_RGB_22: 6129359704233428525
+      LogoVTV_RGB_23: -4896431267570948668
+      LogoVTV_RGB_24: 2945361550788386043
+      LogoVTV_RGB_25: -8411559634571562808
+      LogoVTV_RGB_26: 7875133113713694719
+      LogoVTV_RGB_27: 4210820778474511084
+      LogoVTV_RGB_28: 5811556114501779490
+      LogoVTV_RGB_29: 619976834495402721
+      LogoVTV_RGB_3: 1120607481044721331
+      LogoVTV_RGB_30: -6565804640287441145
+      LogoVTV_RGB_31: -9158509250882843111
+      LogoVTV_RGB_4: 2329889553292418725
+      LogoVTV_RGB_5: 330650160655928610
+      LogoVTV_RGB_6: -8067262630232989743
+      LogoVTV_RGB_7: 7728675642840614896
+      LogoVTV_RGB_8: -703211292554032623
+      LogoVTV_RGB_9: 1623545069414017715
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

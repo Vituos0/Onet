@@ -1,0 +1,8 @@
+{
+    "distance_min_cm": 20,
+    "distance_max_cm": 300,
+    "cluster": {
+        "distance_diff_cm": 1.0,
+        "angle_diff_deg": 20.0
+    }
+}
